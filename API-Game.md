@@ -86,7 +86,7 @@ This is a [`TextGroup`](API-TextGroup) instance representing the debug informati
 
 ### debugInfoUpdaters
 
-This is an array of debug info updaters. A debug info updater receives a [`Text`](API-Text) and updates it with some debug info. (There are some initial ones in this array.)
+This is an array of debug info updaters. A debug info updater receives a [`Text`](API-Text) and updates it with some debug info. (There are some initial ones in this array: `HEngine.FpsGetter`, `HEngine.ItemsGetter`, `HEngine.CollisionsGetter`.)
 
 ### debugTextOptions
 
