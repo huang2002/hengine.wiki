@@ -1,37 +1,53 @@
-# HEngine
+# Documents for `hengine`
 
-A 2D game engine for javascript/typescript.
+`hengine` is a 2D game engine for javascript/typescript. The bundled files can be found in the `dist` directory, including `hengine.js`(an ES module file), `hengine.umd.js`(a UMD module file) and their minified versions(`hengine.min.js`&`hengine.umd.min.js`).
 
-# Usage
+## Usage
 
-## Use it as a UMD module
+### npm
 
-This is the simplest way to use `HEngine`: use a script tag to load it and access the lib via `HEngine` global:
+1. Use npm to install it as a dependency:
 
-```html
-<script crossorigin="anonymous" src="https://unpkg.com/hengine"></script>
-```
+    ```bash
+    npm install hengine
+    ```
 
-([Learn more about `unpkg.com`.](https://unpkg.com/))
+2. Import the exports of this lib:
 
-## Use it as an ES module
+    ```js
+    import { /* ... */ } from "hengine";
+    // or
+    const { /* ... */ } = require("hengine");
+    ```
 
-Install it via `npm` and import what you want:
+3. Use them in your code.
 
-```shell
-npm i hengine
-```
+### CDN
 
-# Learn HEngine
+1. Include one of the following script tags in your HTML file:
 
-## Demos
+    via jsdelivr:
 
-Demos are available [here](https://github.com/huang2002/hengine-demos).
+    ```html
+    <script type="text/javascript" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/hengine@latest/dist/hengine.umd.min.js"></script>
+    ```
+
+    or via unpkg:
+
+    ```html
+    <script type="text/javascript" crossorigin="anonymous" src="https://unpkg.com/hengine@latest/dist/hengine.umd.min.js"></script>
+    ```
+
+2. Access the APIs via the `HE` global.
+
+    ```js
+    const { /* ... */ } = HE;
+    ```
+
+If you want a specified version, just replace `latest` with that in the url. By the way, it is recommended to use a specified version in production.
+
+For more information about these two CDN sites, visit [www.jsdelivr.com](https://www.jsdelivr.com) and [unpkg.com](https://unpkg.com).
 
 ## API Reference
 
-[Start learning APIs.](API)
-
-# Changelog
-
-See [`CHANGELOG.md`](https://github.com/huang2002/hengine/blob/master/CHANGELOG.md).
+You can import these if you use the ES module; or, if you use the UMD module, access them via the `HE` global.
