@@ -48,6 +48,19 @@ If you want a specified version, just replace `latest` with that in the url. By 
 
 For more information about these two CDN sites, visit [www.jsdelivr.com](https://www.jsdelivr.com) and [unpkg.com](https://unpkg.com).
 
+## Environment Requirements
+
+`hengine` depends on some features like `Map`, `Set` and `requestAnimationFrame`. So, if you want to use `hengine` in some older environments that don't support them, remember to include a polyfill lib to fix them.
+
+For instance, include [`hpolyfill`](https://github.com/huang2002/hpolyfill) by putting one of the following script tags in your HTML: (It should be put before other script tags.)
+
+```html
+<!-- via jsdelivr: -->
+<script type="text/javascript" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/hpolyfill@latest/dist/index.js"></script>
+<!-- or via unpkg: -->
+<script type="text/javascript" crossorigin="anonymous" src="https://unpkg.com/hpolyfill@latest/dist/index.js"></script>
+```
+
 ## API Reference
 
 You can import these if you use the ES module; or, if you use the UMD module, access them via the `HE` global.
