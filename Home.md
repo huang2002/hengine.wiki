@@ -66,4 +66,5 @@ For instance, include [`hpolyfill`](https://github.com/huang2002/hpolyfill) by p
 You can import these if you use the ES module; or, if you use the UMD module, access them via the `HE` global.
 
 - [EventEmitter](EventEmitter)
+- [Utils](Utils)
 - (TBC)
