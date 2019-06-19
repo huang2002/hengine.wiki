@@ -153,8 +153,8 @@ namespace Utils {
      * }
      * const bar = Utils.throttle(foo, 100);
      * bar(); // Returns `true` and prints 'foo' in the console immediately.
-     * bar(); // Returns nothing and nothing will happend.
-     * bar(); // Returns nothing and nothing will happend.
+     * bar(); // Returns nothing and nothing will happen.
+     * bar(); // Returns nothing and nothing will happen.
      * ```
      */
     interface throttle<T extends Callback<any, any[], unknown>> {
