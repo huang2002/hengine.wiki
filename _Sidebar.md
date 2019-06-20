@@ -6,5 +6,6 @@
     - [Vector](Vector)
     - [Vertices](Vertices)
     - [Bounds](Bounds)
+    - [Category](Category)
     - [Utils](Utils)
     - (TBC)
