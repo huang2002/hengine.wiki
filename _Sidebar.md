@@ -8,5 +8,6 @@
     - [Vertices](Vertices)
     - [Bounds](Bounds)
     - [Category](Category)
+    - [Collision](Collision)
     - [Utils](Utils)
     - (TBC)
