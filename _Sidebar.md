@@ -4,5 +4,6 @@
 - API Reference
     - [EventEmitter](EventEmitter)
     - [Vector](Vector)
+    - [Bounds](Bounds)
     - [Utils](Utils)
     - (TBC)

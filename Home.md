@@ -67,5 +67,6 @@ You can import these if you use the ES module; or, if you use the UMD module, ac
 
 - [EventEmitter](EventEmitter)
 - [Vector](Vector)
+- [Bounds](Bounds)
 - [Utils](Utils)
 - (TBC)
