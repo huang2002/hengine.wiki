@@ -35,8 +35,8 @@ class Bounds {
     move(deltaX: number, deltaY: number): void;
     /**
      * @desc Move the bounds according to `vector`.
-     * @param vector A vector-like object that describes how to move the bounds.
-     * @param scale If provided, scale `vector` by this before moving.
+     * @param vector A vector-like object that describes the movement.
+     * @param scale If provided, scale the movement before moving.
      */
     moveVector(vector: VectorLike, scale?: number): void;
     /**
