@@ -121,6 +121,9 @@ namespace Utils {
      * @desc Get a wrapper of the callback which delays the invocation
      * and ignores frequent invocation during the delay.
      * @param T The type of the callback.
+     * @param callback The callback to debounce.
+     * @param delay The delay in milliseconds.
+     * (Default: `Utils.debounce.defaultDelay`)
      * @example
      * ```ts
      * function foo() {
@@ -133,14 +136,12 @@ namespace Utils {
      * // Prints only one 'foo' in the console after 10ms.
      * ```
      */
-    interface debounce<T extends Callback<void, any[], unknown>> {
-        /**
-         * @desc Debounce the callback.
-         * @param callback The callback to debounce.
-         * @param delay The delay in milliseconds.
-         * (Default: `Utils.debounce.defaultDelay`)
-         */
-        (callback: T, delay?: number): DebounceWrapper<T>);
+    function debounce<T extends Callback<void, any[], unknown>>(callback: T, delay?: number): DebounceWrapper<T>;
+
+    /**
+     * @desc Here are some properties on `debounce`.
+     */
+    namespace debounce {
         /**
          * @desc The default delay.
          */
@@ -150,6 +151,9 @@ namespace Utils {
      * @desc Get a wrapper of the callback which ignores
      * frequent invocation in the threshold.
      * @param T The type of the callback.
+     * @param callback The callback to throttle.
+     * @param threshold The threshold in milliseconds.
+     * (Default: `Utils.throttle.defaultThreshold`)
      * @example
      * ```ts
      * function foo() {
@@ -162,18 +166,16 @@ namespace Utils {
      * bar(); // Returns nothing and nothing will happen.
      * ```
      */
-    interface throttle<T extends Callback<any, any[], unknown>> {
-        /**
-         * @desc Throttle the callback.
-         * @param callback The callback to throttle.
-         * @param threshold The threshold in milliseconds.
-         * (Default: `Utils.throttle.defaultThreshold`)
-         */
-        (callback: T, threshold?: number): ThrottleWrapper<T>);
+    function throttle<T extends Callback<any, any[], unknown>>(callback: T, threshold?: number): ThrottleWrapper<T>;
+
+    /**
+     * @desc Here are the properties on `throttle`.
+     */
+    namespace throttle {
         /**
          * @desc The default threshold.
          */
-        defaultThreshold: number;
+        let defaultThreshold: number;
     }
     /**
      * @desc Get a cached version of the callback.
