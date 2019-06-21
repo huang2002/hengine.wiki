@@ -8,6 +8,7 @@
     - [Vector](Vector)
     - [Vertices](Vertices)
     - [Category](Category)
+    - [Transition](Transition)
     - [Pool](Pool)
     - [Timing](Timing)
     - [Bounds](Bounds)
