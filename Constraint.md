@@ -26,7 +26,7 @@ type ConstraintOptions = Partial<{
 /**
  * @desc The class of constraints.
  */
-class Constraint implements Required<ConstraintOptions>, Renderable {
+class Constraint implements Renderable {
     /**
      * @desc The defaults of constraint options.
      */

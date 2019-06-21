@@ -90,8 +90,7 @@ interface BodyEvents {
 /**
  * @desc The class of body objects representing rigid bodies.
  */
-abstract class Body extends EventEmitter<BodyEvents>
-    implements Required<BodyOptions>, BodyLike, Renderable {
+abstract class Body extends EventEmitter<BodyEvents> implements BodyLike, Renderable {
     /**
      * @desc The precision of normal vectors. (used internally)
      */
