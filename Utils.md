@@ -27,7 +27,8 @@ namespace Utils {
      */
     interface DebounceWrapper<T extends DebounceCallback> {
         /**
-         * @desc The wrapper receives the same arguments as the callback, but it returns nothing.
+         * @desc The wrapper receives the same arguments as the callback,
+         * but it returns nothing.
          */
         (...args: Parameters<T>): void;
         /**
@@ -45,7 +46,8 @@ namespace Utils {
      */
     interface ThrottleWrapper<T extends ThrottleCallback> {
         /**
-         * @desc The wrapper receives the same arguments as the callback, but its return value depends.
+         * @desc The wrapper receives the same arguments as the callback,
+         * but its return value depends.
          * @returns What the callback returns if it is invoked; nothing otherwise.
          */
         (...args: Parameters<T>): ReturnType<T> | void;
@@ -116,7 +118,8 @@ namespace Utils {
      */
     function distance(x1: number, y1: number, x2: number, y2: number): number;
     /**
-     * @desc Get a wrapper of the callback which delays the invocation and ignores frequent invocation during the delay.
+     * @desc Get a wrapper of the callback which delays the invocation
+     * and ignores frequent invocation during the delay.
      * @param T The type of the callback.
      * @example
      * ```ts
@@ -134,7 +137,8 @@ namespace Utils {
         /**
          * @desc Debounce the callback.
          * @param callback The callback to debounce.
-         * @param delay The delay in milliseconds. (Default: `Utils.debounce.defaultDelay`)
+         * @param delay The delay in milliseconds.
+         * (Default: `Utils.debounce.defaultDelay`)
          */
         (callback: T, delay?: number): DebounceWrapper<T>);
         /**
@@ -143,7 +147,8 @@ namespace Utils {
         defaultDelay: number;
     }
     /**
-     * @desc Get a wrapper of the callback which ignores frequent invocation in the threshold.
+     * @desc Get a wrapper of the callback which ignores
+     * frequent invocation in the threshold.
      * @param T The type of the callback.
      * @example
      * ```ts
@@ -161,7 +166,8 @@ namespace Utils {
         /**
          * @desc Throttle the callback.
          * @param callback The callback to throttle.
-         * @param threshold The threshold in milliseconds. (Default: `Utils.throttle.defaultThreshold`)
+         * @param threshold The threshold in milliseconds.
+         * (Default: `Utils.throttle.defaultThreshold`)
          */
         (callback: T, threshold?: number): ThrottleWrapper<T>);
         /**

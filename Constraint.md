@@ -6,7 +6,8 @@
  */
 type ConstraintStyle = CommonStyle & StrokeStyle;
 /**
- * @desc The type of constraint options. (The explanation of these properties can be found in the definition of the `Constraint` class.)
+ * @desc The type of constraint options. (The explanation of these properties
+ * can be found in the definition of the `Constraint` class.)
  */
 type ConstraintOptions = Partial<{
     origin: Vector | Body | null;
@@ -35,7 +36,8 @@ class Constraint implements Required<ConstraintOptions>, Renderable {
      */
     static defaultStyle: ConstraintStyle;
     /**
-     * @desc The constructor which accepts an optional option object. (The options will be merged with the defaults.)
+     * @desc The constructor which accepts an optional option object.
+     * (The options will be merged with the defaults.)
      */
     constructor(options?: ConstraintOptions);
     /**

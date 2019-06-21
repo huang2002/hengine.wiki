@@ -74,7 +74,10 @@ class Vector {
      * console.log(v2); // (150, -150)
      * ```
      */
-    static distribute(vector0: VectorLike, vector1: VectorLike, vector2: VectorLike, k1: number, k2: number, scale?: number): void;
+    static distribute(
+        vector0: VectorLike, vector1: VectorLike, vector2: VectorLike,
+        k1: number, k2: number, scale?: number
+    ): void;
     /**
      * @desc The constructor which accepts optional components.
      * @param x The x component.
@@ -110,7 +113,8 @@ class Vector {
      */
     getNorm(): number;
     /**
-     * @desc Set the norm of the vector. (Nothing will happen if the current norm of the vector is zero.)
+     * @desc Set the norm of the vector.
+     * (Nothing will happen if the current norm of the vector is zero.)
      */
     setNorm(norm: number): this;
     /**
@@ -144,7 +148,8 @@ class Vector {
      */
     shrink(shrinkX: number, shrinkY?: number, origin?: VectorLike): this;
     /**
-     * @desc Add `delta` to the norm of the vector. (Nothing will happen if the current norm of the vector is zero.)
+     * @desc Add `delta` to the norm of the vector.
+     * (Nothing will happen if the current norm of the vector is zero.)
      */
     grow(delta: number): this;
     /**

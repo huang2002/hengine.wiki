@@ -37,11 +37,13 @@ type CollisionInfo = CollisionResult & Readonly<{
 }>;
 /**
  * @desc The type of collision checkers that detect collisions.
- * @returns A collision information object if the given bodies collide with each other; `null` otherwise.
+ * @returns A collision information object if the given bodies collide
+ * with each other; `null` otherwise.
  */
 type CollisionChecker = (body1: BodyLike, body2: BodyLike) => CollisionResult | null;
 /**
- * @desc This namespace contains some methods to deal with collision detection and some collision checkers.
+ * @desc This namespace contains some methods to deal with collision detection
+ * and some collision checkers.
  */
 namespace Collision {
     /**
@@ -57,7 +59,8 @@ namespace Collision {
      */
     namespace Checker {
         /**
-         * @desc Check collision using the AABB box model. (Use the bounds of the bodies internally.)
+         * @desc Check collision using the AABB box model.
+         * (Use the bounds of the bodies internally.)
          */
         const AABB: CollisionChecker;
         /**
@@ -65,11 +68,13 @@ namespace Collision {
          */
         const SAT: CollisionChecker;
         /**
-         * @desc Check collision by comparing the distance between given bodies and the sum of their radiuses.
+         * @desc Check collision by comparing the distance between given bodies
+         * and the sum of their radiuses.
          */
         const Distance: CollisionChecker;
         /**
-         * @desc Check collision using `AABB` or `SAT` depending on the `isCircle` properties on given bodies.
+         * @desc Check collision using `AABB` or `SAT` depending
+         * on the `isCircle` properties on given bodies.
          */
         const Smart: CollisionChecker;
     }

@@ -9,7 +9,8 @@ interface Projection {
     max: number;
 }
 /**
- * @desc The type of body-like objects. (The explanation of these properties can be found in the definition of the `Body` class.)
+ * @desc The type of body-like objects. (The explanation of these
+ * properties can be found in the definition of the `Body` class.)
  */
 interface BodyLike {
     isCircle: boolean;
@@ -21,7 +22,8 @@ interface BodyLike {
     project(direction: Vector): Projection;
 }
 /**
- * @desc The type of body options. (The explanation of these properties can be found in the definition of the `Body` class.)
+ * @desc The type of body options. (The explanation of these
+ * properties can be found in the definition of the `Body` class.)
  */
 type BodyOptions = Partial<{
     tag: CategoryTag;
@@ -75,24 +77,28 @@ interface BodyEvents {
      */
     click: PointerEventParameters;
     /**
-     * @desc Emits after dragging the body starts. (No arguments if the event is not triggered by a pointer.)
+     * @desc Emits after dragging the body starts. (No arguments
+     * if the event is not triggered by a pointer.)
      */
     dragStart: PointerEventParameters | [];
     /**
-     * @desc Emits after dragging the body ends. (No arguments if the event is not triggered by a pointer.)
+     * @desc Emits after dragging the body ends. (No arguments
+     * if the event is not triggered by a pointer.)
      */
     dragEnd: PointerEventParameters | [];
 }
 /**
  * @desc The class of body objects representing rigid bodies.
  */
-abstract class Body extends EventEmitter<BodyEvents> implements Required<BodyOptions>, BodyLike, Renderable {
+abstract class Body extends EventEmitter<BodyEvents>
+    implements Required<BodyOptions>, BodyLike, Renderable {
     /**
      * @desc The precision of normal vectors. (used internally)
      */
     static normalPrecision: number;
     /**
-     * @desc The maximum speed that a static body can have. That is, a body have a larger speed will be considered nonstatic.
+     * @desc The maximum speed that a static body can have. That is,
+     * a body have a larger speed will be considered nonstatic.
      */
     static maxStaticSpeed: number;
     /**
@@ -100,7 +106,8 @@ abstract class Body extends EventEmitter<BodyEvents> implements Required<BodyOpt
      */
     static defaults: BodyOptions;
     /**
-     * @desc The constructor which accepts an optional option object. (The options will be merged with the defaults.)
+     * @desc The constructor which accepts an optional option object.
+     * (The options will be merged with the defaults.)
      */
     constructor(options?: Readonly<BodyOptions>);
     /**
@@ -116,23 +123,28 @@ abstract class Body extends EventEmitter<BodyEvents> implements Required<BodyOpt
      */
     readonly bounds: Bounds;
     /**
-     * @desc The area of the body. (Should be calculated internally instead of set manually.)
+     * @desc The area of the body. (Should be calculated internally
+     * instead of set manually.)
      */
     readonly area: number;
     /**
-     * @desc The normals of the body. (Should be calculated internally instead of set manually.)
+     * @desc The normals of the body. (Should be calculated internally
+     * instead of set manually.)
      */
     readonly normals: ReadonlyArray<Vector>;
     /**
-     * @desc The scale of the body in x axis. (Should be updated via `setScale()`, `scale()` or `shrink()`.)
+     * @desc The scale of the body in x axis. (Should be updated
+     * via `setScale()`, `scale()` or `shrink()`.)
      */
     readonly scaleX: number;
     /**
-     * @desc The scale of the body in y axis. (Should be updated via `setScale()`, `scale()` or `shrink()`.)
+     * @desc The scale of the body in y axis. (Should be updated
+     * via `setScale()`, `scale()` or `shrink()`.)
      */
     readonly scaleY: number;
     /**
-     * @desc The rotation of the body. (Should be updated via `setRotation()` or `rotate()`.)
+     * @desc The rotation of the body. (Should be updated via
+     * `setRotation()` or `rotate()`.)
      */
     readonly rotation: number;
     /**
@@ -172,7 +184,8 @@ abstract class Body extends EventEmitter<BodyEvents> implements Required<BodyOpt
      */
     collisionFilter: number;
     /**
-     * @desc A filter that tells what bodies that this body should act like a sensor when collided with.
+     * @desc A filter that tells what bodies that this body should
+     * act like a sensor when collided with.
      */
     sensorFilter: number;
     /**
@@ -318,7 +331,8 @@ abstract class Body extends EventEmitter<BodyEvents> implements Required<BodyOpt
     /**
      * @desc Apply a force to the body.
      * @param force A vector-like object representing the force.
-     * @param point An optional vector-like object representing the point. (Default: the gravity center of the body)
+     * @param point An optional vector-like object representing the point.
+     * (Default: the gravity center of the body)
      */
     applyForce(force: VectorLike, point?: VectorLike): this;
     /**

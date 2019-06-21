@@ -31,10 +31,13 @@ namespace Vertices {
      * @desc Create an array representing the vertices of a regular polygon.
      * @param edges The edge count of the regular polygon.
      * @param radius The radius of the regular polygon.
-     * @param rotation An optional number the indicates the rotation of the regular polygon. (Default: `-Math.PI / 2`)
+     * @param rotation An optional number the indicates the rotation of the regular polygon.
+     * (Default: `-Math.PI / 2`)
      * @returns An array of vectors representing the vertices.
      */
-    const createPolygon: Utils.CacheWrapper<(this: void, edges: number, radius: number, rotation?: number) => Vector[]>;
+    const createPolygon: Utils.CacheWrapper<
+        (this: void, edges: number, radius: number, rotation?: number) => Vector[]
+    >;
     /**
      * @desc Create an array representing the vertices of a star.
      * @param angles The angle count of the star.
@@ -43,7 +46,9 @@ namespace Vertices {
      * @param rotation An optional number the indicates the rotation of the star. (Default: `-Math.PI / 2`)
      * @returns An array of vectors representing the vertices.
      */
-    const createStar: Utils.CacheWrapper<(this: void, angles: number, innerRadius: number, outerRadius: number, rotation?: number) => Vector[]>;
+    const createStar: Utils.CacheWrapper<
+        (this: void, angles: number, innerRadius: number, outerRadius: number, rotation?: number) => Vector[]
+    >;
     /**
      * @desc Create an array representing the vertices of a rectangle.
      * @param width The width of the rectangle.
@@ -51,6 +56,8 @@ namespace Vertices {
      * @param rotation An optional number the indicates the rotation of the rectangle. (Default: 0)
      * @returns An array of vectors representing the vertices.
      */
-    const createRectangle: Utils.CacheWrapper<(this: void, width: number, height: number, rotation?: number) => Vector[]>;
+    const createRectangle: Utils.CacheWrapper<
+        (this: void, width: number, height: number, rotation?: number) => Vector[]
+    >;
 }
 ```
