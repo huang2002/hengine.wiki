@@ -327,7 +327,7 @@ abstract class Body extends EventEmitter<BodyEvents> implements Required<BodyOpt
     move(deltaX: number, deltaY: number): this;
     /**
      * @desc Move the body according to `vector`.
-     * @param vector A vector-like object that describe the movement.
+     * @param vector A vector-like object that describes the movement.
      * @param scale If provided, scale the movement before moving.
      */
     moveVector(vector: VectorLike, scale?: number): this;
