@@ -10,7 +10,7 @@ class Pool<T, O = any> {
     /**
      * @desc The constructor that receives the object factory and the optional options for it.
      */
-    constructor(factory: new (options?: O) => T, options?: O | undefined);
+    constructor(factory: new (options?: O) => T, options?: O);
     /**
      * @desc The object factory used to create new objects.
      */
@@ -18,7 +18,7 @@ class Pool<T, O = any> {
     /**
      * @desc The optional options for the factory.
      */
-    options?: O | undefined;
+    options?: O;
     /**
      * @desc The size of the pool.
      */
