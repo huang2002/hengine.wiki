@@ -9,6 +9,7 @@
     - [Vertices](Vertices)
     - [Category](Category)
     - [Pool](Pool)
+    - [Timing](Timing)
     - [Bounds](Bounds)
     - [Collision](Collision)
     - [Utils](Utils)

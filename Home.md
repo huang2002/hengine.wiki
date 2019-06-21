@@ -78,6 +78,7 @@ You can import these if you use the ES module; or, if you use the UMD module, ac
 - [Vertices](Vertices)
 - [Category](Category)
 - [Pool](Pool)
+- [Timing](Timing)
 - [Bounds](Bounds)
 - [Collision](Collision)
 - [Utils](Utils)
