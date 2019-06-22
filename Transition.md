@@ -26,6 +26,7 @@ interface TransitionEvents {
     start: [];
     /**
      * @desc Emits after the transition updates.
+     * @param timeScale The time scale.
      */
     update: number;
     /**
