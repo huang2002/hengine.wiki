@@ -3,6 +3,7 @@
 - [Home Page](Home)
 - API Reference
     - [EventEmitter](EventEmitter)
+    - [Renderer](Renderer)
     - [Body](Body)
     - [Constraint](Constraint)
     - [Vector](Vector)
