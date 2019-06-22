@@ -10,6 +10,7 @@
     - [Category](Category)
     - [Transition](Transition)
     - [Pool](Pool)
+    - [Sizing](Sizing)
     - [Timing](Timing)
     - [Bounds](Bounds)
     - [Collision](Collision)
