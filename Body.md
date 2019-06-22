@@ -62,14 +62,18 @@ type BodyOptions = Partial<{
 interface BodyEvents {
     /**
      * @desc Emits before updating the body.
+     * @param timeScale The time scale.
      */
     willUpdate: number;
     /**
      * @desc Emits after updating the body.
+     * @param timeScale The time scale.
      */
     didUpdate: number;
     /**
-     * @desc Emits when after body is collided with another body.
+     * @desc Emits after body is collided with another body.
+     * @param body The body that collides with this body.
+     * @param collisionInfo THe information of the collision.
      */
     collision: [Body, CollisionInfo];
     /**
