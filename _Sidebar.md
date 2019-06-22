@@ -4,6 +4,7 @@
 - API Reference
     - [EventEmitter](EventEmitter)
     - [Renderer](Renderer)
+    - [Pointer](Pointer)
     - [Body](Body)
     - [Constraint](Constraint)
     - [Vector](Vector)
