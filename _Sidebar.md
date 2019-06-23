@@ -5,6 +5,7 @@
     - [EventEmitter](EventEmitter)
     - [Renderer](Renderer)
     - [Pointer](Pointer)
+    - [Timer](Timer)
     - [Body](Body)
     - [Constraint](Constraint)
     - [Vector](Vector)
