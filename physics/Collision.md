@@ -64,7 +64,7 @@ namespace Collision {
          */
         const AABB: CollisionChecker;
         /**
-         * @desc Check collision using the SAT theory.
+         * @desc Check collision using the SAT(Separating Axis Theorem).
          */
         const SAT: CollisionChecker;
         /**
