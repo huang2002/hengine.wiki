@@ -8,12 +8,12 @@
  * want to add you own ones, you may use `Inspector.defaults.callbacks.push()`
  * to do that.)
  */
-export declare type InspectorCallback = Utils.Callback<void, Engine, string>;
+type InspectorCallback = Utils.Callback<void, Engine, string>;
 /**
  * @desc The type of inspector options. (The explanation of these
  * properties can be found in the definition of the `Inspector` class.)
  */
-export declare type InspectorOptions = Partial<{
+type InspectorOptions = Partial<{
     paragraph: Paragraph;
     callbacks: InspectorCallback[];
     boundsStroke: RenderingStyle | null;
@@ -25,7 +25,7 @@ export declare type InspectorOptions = Partial<{
 /**
  * @desc The class of inspectors.
  */
-export declare class Inspector {
+class Inspector {
     /**
      * @desc The defaults of inspector options.
      */

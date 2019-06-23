@@ -5,7 +5,7 @@
  * @desc The type of timer options. (The explanation of these
  * properties can be found in the definition of the `Timer` class.)
  */
-export declare type TimerOptions = Partial<{
+type TimerOptions = Partial<{
     delay: number;
     allowRAF: boolean;
     fixDelay: boolean;
@@ -13,7 +13,7 @@ export declare type TimerOptions = Partial<{
 /**
  * @desc The events of timers.
  */
-export interface TimerEvents {
+interface TimerEvents {
     /**
      * @desc Emits when the timer ticks.
      * @param deltaTime The delta time since last tick.
@@ -23,7 +23,7 @@ export interface TimerEvents {
 /**
  * @desc The class of timers.
  */
-export declare class Timer extends EventEmitter<TimerEvents> {
+class Timer extends EventEmitter<TimerEvents> {
     /**
      * @desc The threshold delay of `requestAnimationFrame` usage in milliseconds. That is,
      * a frame whose delay is less than this value will use `requestAnimationFrame` if allowed.
