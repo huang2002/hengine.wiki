@@ -71,20 +71,38 @@ For instance, include [`hpolyfill`](https://github.com/huang2002/hpolyfill) by p
 
 You can import these if you use the ES module; or, if you use the UMD module, access them via the `HE` global.
 
+### common
+
 - [EventEmitter](EventEmitter)
-- [Renderer](Renderer)
+- [Pool](Pool)
+- [Utils](Utils)
+
+### core
+
 - [Pointer](Pointer)
 - [Timer](Timer)
-- [Body](Body)
-- [Constraint](Constraint)
+
+### geometry
+
+- [Bounds](Bounds)
 - [Vector](Vector)
 - [Vertices](Vertices)
+
+### physics
+
+- [Body](Body)
 - [Category](Category)
-- [Transition](Transition)
-- [Pool](Pool)
-- [Sizing](Sizing)
-- [Timing](Timing)
-- [Bounds](Bounds)
 - [Collision](Collision)
-- [Utils](Utils)
-- (TBC)
+- [Constraint](Constraint)
+
+### renderer
+
+- [Renderer](Renderer)
+- [Sizing](Sizing)
+
+### transition
+
+- [Timing](Timing)
+- [Transition](Transition)
+
+(TBC)
