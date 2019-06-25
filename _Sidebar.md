@@ -19,6 +19,7 @@
     - graph
         - [Shape](Shape)
         - [Style](Style)
+        - [Text](Text)
     - physics
         - [Body](Body)
         - [Category](Category)
