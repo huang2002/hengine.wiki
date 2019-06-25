@@ -16,6 +16,8 @@
         - [Bounds](Bounds)
         - [Vector](Vector)
         - [Vertices](Vertices)
+    - graph
+        - [Style](Style)
     - physics
         - [Body](Body)
         - [Category](Category)
