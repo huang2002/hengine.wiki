@@ -17,6 +17,7 @@
         - [Vector](Vector)
         - [Vertices](Vertices)
     - graph
+        - [Shape](Shape)
         - [Style](Style)
     - physics
         - [Body](Body)
