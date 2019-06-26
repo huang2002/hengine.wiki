@@ -17,6 +17,7 @@
         - [Vector](Vector)
         - [Vertices](Vertices)
     - graph
+        - [Circle](Circle)
         - [Layer](Layer)
         - [Paragraph](Paragraph)
         - [Polygon](Polygon)
