@@ -22,6 +22,7 @@
         - [Line](Line)
         - [Paragraph](Paragraph)
         - [Polygon](Polygon)
+        - [Rectangle](Rectangle)
         - [Shape](Shape)
         - [Sprite](Sprite)
         - [Style](Style)
