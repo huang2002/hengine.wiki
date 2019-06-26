@@ -18,6 +18,7 @@
         - [Vertices](Vertices)
     - graph
         - [Shape](Shape)
+        - [Sprite](Sprite)
         - [Style](Style)
         - [Text](Text)
     - physics
