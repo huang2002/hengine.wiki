@@ -19,6 +19,7 @@
     - graph
         - [Layer](Layer)
         - [Paragraph](Paragraph)
+        - [Polygon](Polygon)
         - [Shape](Shape)
         - [Sprite](Sprite)
         - [Style](Style)

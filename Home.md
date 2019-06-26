@@ -95,6 +95,7 @@ You can import these if you use the ES module; or, if you use the UMD module, ac
 
 - [Layer](Layer)
 - [Paragraph](Paragraph)
+- [Polygon](Polygon)
 - [Shape](Shape)
 - [Sprite](Sprite)
 - [Style](Style)
