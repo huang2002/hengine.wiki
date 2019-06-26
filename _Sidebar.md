@@ -19,6 +19,7 @@
     - graph
         - [Circle](Circle)
         - [Layer](Layer)
+        - [Line](Line)
         - [Paragraph](Paragraph)
         - [Polygon](Polygon)
         - [Shape](Shape)
