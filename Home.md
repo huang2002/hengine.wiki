@@ -2,7 +2,7 @@
 
 ## Introduction
 
-`hengine` is a 2D game engine for javascript/typescript.
+`hengine` is a 2D graphic engine for javascript/typescript.
 
 The bundled files can be found in the `dist` directory, including `hengine.js`(an ES module file), `hengine.umd.js`(a UMD module file) and their minified versions(`hengine.min.js`&`hengine.umd.min.js`).
 
