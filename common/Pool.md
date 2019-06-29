@@ -2,7 +2,7 @@
 
 ```ts
 /**
- * @desc The pools are used manage objects that can be reused.
+ * @desc The pools are used to manage objects that can be reused.
  * @param T The type of the object to manage.
  * @param O The type of the options of the factory.
  */
