@@ -148,7 +148,7 @@ class Renderer extends EventEmitter<RendererEvents> implements RendererLike {
     resize(width: number, height: number, ratio?: number): this;
     /**
      * @desc Fill/Clear the canvas.
-     * @param color If nullable, clear the canvas;
+     * @param color If null, clear the canvas;
      * otherwise, fill the canvas with `color`.
      */
     fill(color: RenderingStyle | null): void;

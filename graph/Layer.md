@@ -89,7 +89,7 @@ class Layer implements Renderable, RendererLike {
      */
     cache(immediate?: boolean): void;
     /**
-     * @desc Fill the layer with the given color if it is nonnullable; otherwise, clear it.
+     * @desc Fill the layer with the given color if it is not null; otherwise, clear it.
      */
     fill(color: RenderingStyle | null): void;
     /**

@@ -90,7 +90,7 @@ class Scene extends EventEmitter<SceneEvents> {
      */
     timeScale: number;
     /**
-     * @desc The background of the scene. (Transparent if nullable.)
+     * @desc The background of the scene. (Transparent if it is null.)
      */
     background: RenderingStyle | null;
     /**
@@ -110,11 +110,11 @@ class Scene extends EventEmitter<SceneEvents> {
      */
     effects: SceneEffect[];
     /**
-     * @desc The collision checker to use. (No collision detection if nullable.)
+     * @desc The collision checker to use. (No collision detection if it is null.)
      */
     collisionChecker: CollisionChecker | null;
     /**
-     * @desc The interaction checker to use. (No interaction detection if nullable.)
+     * @desc The interaction checker to use. (No interaction detection if it is null.)
      */
     pointerChecker: CollisionChecker | null;
     /**
@@ -158,7 +158,7 @@ class Scene extends EventEmitter<SceneEvents> {
      */
     getFocus(filter?: Utils.Callback<void, Body, any>): Body | null;
     /**
-     * @desc Set the dragging target if `target` is nonnullable; otherwise, clear dragging.
+     * @desc Set the dragging target if `target` is not null; otherwise, clear dragging.
      */
     drag(target: Body | null): void;
     /**

@@ -60,7 +60,7 @@ class Engine {
      */
     createScene(options?: SceneOptions): Scene;
     /**
-     * @desc Exit the current scene and then enter the given scene if it is nonnullable.
+     * @desc Exit the current scene and then enter the given scene if it is not null.
      */
     enter(scene: Scene | null): void;
     /**

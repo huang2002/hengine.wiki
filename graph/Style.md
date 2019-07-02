@@ -36,7 +36,7 @@ interface CommonStyle {
  */
 interface StrokeStyle {
     /**
-     * @desc The stroke style. (If nullable, it strokes nothing.)
+     * @desc The stroke style. (If null, it strokes nothing.)
      */
     strokeStyle: RenderingStyle | null;
     /**
@@ -69,7 +69,7 @@ interface StrokeStyle {
  */
 interface FillStyle {
     /**
-     * @desc The fill style. (If nullable, it strokes nothing.)
+     * @desc The fill style. (If null, it strokes nothing.)
      */
     fillStyle: RenderingStyle | null;
 }
