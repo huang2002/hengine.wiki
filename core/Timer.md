@@ -74,21 +74,32 @@ class Timer extends EventEmitter<TimerEvents> {
      */
     reschedule(delay: number): void;
     /**
-     * @desc Add `callback` to the schedule of the timer.
-     * @param callback The callback to be invoked with optional arguments.
-     * @param timeout The timeout after which the callback should be invoked. (Exclude pause duration.)
-     * @param args The optional arguments passed to `callback`.
+     * @desc Like `window.setTimeout`, but exclude pause duration from the timeout.
      * @returns A schedule id which can be used to remove the schedule callback.
      */
-    setSchedule<T extends any[] = any[]>(
+    setTimeout<T extends any[] = any[]>(
         callback: Utils.Callback<void, T, void>,
         timeout: number,
         ...args: T
     ): number;
     /**
-     * @desc Remove the specific schedule callback.
-     * @param id The number returned by `setSchedule` used to identify the schedule.
+     * @desc Remove the specific timeout callback.
+     * @param id The number returned by `setTimeout` used to identify the schedule.
      */
-    clearSchedule(id: number): void;
+    clearTimeout(id: number): void;
+    /**
+     * @desc Like `window.setInterval`, but exclude pause duration from the interval.
+     * @returns A schedule id which can be used to remove the schedule callback.
+     */
+    setInterval<T extends any[] = any[]>(
+        callback: Utils.Callback<void, T, void>,
+        interval: number,
+        ...args: T
+    ): number;
+    /**
+     * @desc Remove the specific interval callback.
+     * @param id The number returned by `setInterval` used to identify the schedule.
+     */
+    clearInterval(id: number): void;
 }
 ```

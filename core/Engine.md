@@ -13,11 +13,34 @@ type EngineOptions = Partial<{
     baseTime: number;
     maxTimeScale: number;
     currentScene: Scene | null;
+    rerenderOnResize: boolean;
+    restoration: boolean;
 }>;
+/**
+ * @desc The events of engines.
+ */
+interface EngineEvents {
+    /**
+     * @desc Emits before the engine updates current scene.
+     */
+    willUpdate: number;
+    /**
+     * @desc Emits after the engine updates current scene.
+     */
+    didUpdate: number;
+    /**
+     * @desc Emits before the engine renders current scene.
+     */
+    willRender: Renderer;
+    /**
+     * @desc Emits after the engine renders current scene.
+     */
+    didRender: Renderer;
+}
 /**
  * @desc The class of engines.
  */
-class Engine {
+class Engine extends EventEmitter<EngineEvents> {
     /**
      * @desc The defaults of engine options.
      */
@@ -55,6 +78,15 @@ class Engine {
      * @desc The current scene instance.
      */
     currentScene: Scene | null;
+    /**
+     * @desc Whether to rerender after resizing.
+     */
+    rerenderOnResize: boolean;
+    /**
+     * @desc Whether to save the rendering context state before rendering
+     * and restore it after rendering.
+     */
+    restoration: boolean;
     /**
      * @desc Create a scene and provide some defaults to it according to the engine.
      */

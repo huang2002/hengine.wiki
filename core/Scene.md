@@ -55,11 +55,11 @@ interface SceneEvents {
     /**
      * @desc Emits before the scene renders.
      */
-    willRender: CanvasRenderingContext2D;
+    willRender: Renderer;
     /**
      * @desc Emits after the scene renders.
      */
-    didRender: CanvasRenderingContext2D;
+    didRender: Renderer;
     /**
      * @desc Emits after the scene is exited.
      */

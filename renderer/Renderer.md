@@ -49,7 +49,7 @@ type RendererOptions = Partial<{
  */
 interface RendererEvents {
     /**
-     * @desc Emits after resizing.
+     * @desc Emits after resizing the canvas.
      */
     resize: [];
 }
