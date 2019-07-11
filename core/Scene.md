@@ -28,6 +28,7 @@ type SceneOptions = Partial<{
     timeScale: number;
     background: RenderingStyle | null;
     clean: boolean;
+    camera: Camera | null;
     pointer: Pointer | null;
     objects: SceneObject[];
     attachments: SceneObject[];
@@ -125,6 +126,10 @@ class Scene extends EventEmitter<SceneEvents> {
      * @desc The fps value of the scene. (Reflects the `delay` property.)
      */
     fps: number;
+    /**
+     * @desc The camera of the scene.
+     */
+    camera: Camera | null;
     /**
      * @desc The pointer to use.
      */
