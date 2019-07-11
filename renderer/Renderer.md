@@ -159,11 +159,11 @@ class Renderer extends EventEmitter<RendererEvents> implements RendererLike {
     /**
      * @desc Convert a position from the document into one in the inner view.
      */
-    outer2inner(position: VectorLike): Vector;
+    toInnerPosition(position: VectorLike): Vector;
     /**
      * @desc Convert a position from the inner view into one in the document.
      */
-    inner2outer(position: VectorLike): Vector;
+    toOuterPosition(position: VectorLike): Vector;
     /**
      * @desc Create a layer and provide some defaults for it according to the renderer.
      */
