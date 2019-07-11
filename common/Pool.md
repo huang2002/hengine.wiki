@@ -20,7 +20,8 @@ class Pool<T, O = any> {
      */
     options?: O;
     /**
-     * @desc The size of the pool.
+     * @desc The size of the pool. (Can be set to a given number
+     * to prepare some objects in the pool.)
      */
     size: number;
     /**
