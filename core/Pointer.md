@@ -11,6 +11,7 @@ type PointerTransform = (position: Vector) => Vector;
  */
 type PointerOptions = Partial<{
     target: EventTarget;
+    pretransform: null | PointerTransform;
     transform: null | PointerTransform;
     isTouchMode: boolean;
     holdOnly: boolean;
@@ -98,6 +99,10 @@ class Pointer extends EventEmitter<PointerEvents> implements BodyLike {
      * followed by an `end` event within this time will trigger a `click` event.
      */
     clickThreshold: number;
+    /**
+     * @desc The pre-transform function to use. (No pre-transform if omitted.)
+     */
+    pretransform: null | PointerTransform;
     /**
      * @desc The transform function to use. (No transform if omitted.)
      */
