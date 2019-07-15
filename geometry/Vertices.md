@@ -5,6 +5,7 @@
  * @desc This namespace provides some utils to deal with vertices.
  */
 namespace Vertices {
+
     /**
      * @desc Create an array of vectors from an array of numbers.
      * @param array An array of numbers.
@@ -20,6 +21,7 @@ namespace Vertices {
      * ```
      */
     function fromArray(array: number[]): Vector[];
+
     /**
      * @desc Find the vertex that is the closest to the target point.
      * @param target A vector-like object that stands for the target point.
@@ -27,6 +29,7 @@ namespace Vertices {
      * @returns A vertex in `vertices` that is the closest to the target point.
      */
     function findClosest<T extends VectorLike>(target: VectorLike, vertices: readonly T[]): T;
+
     /**
      * @desc Create an array representing the vertices of a regular polygon.
      * @param edges The edge count of the regular polygon.
@@ -38,6 +41,7 @@ namespace Vertices {
     const createPolygon: Utils.CacheWrapper<
         (this: void, edges: number, radius: number, rotation?: number) => Vector[]
     >;
+
     /**
      * @desc Create an array representing the vertices of a star.
      * @param angles The angle count of the star.
@@ -49,6 +53,7 @@ namespace Vertices {
     const createStar: Utils.CacheWrapper<
         (this: void, angles: number, innerRadius: number, outerRadius: number, rotation?: number) => Vector[]
     >;
+
     /**
      * @desc Create an array representing the vertices of a rectangle.
      * @param width The width of the rectangle.
@@ -59,5 +64,6 @@ namespace Vertices {
     const createRectangle: Utils.CacheWrapper<
         (this: void, width: number, height: number, rotation?: number) => Vector[]
     >;
+
 }
 ```
