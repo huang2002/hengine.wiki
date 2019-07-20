@@ -92,6 +92,13 @@ class Vector {
     ): void;
 
     /**
+     * @desc Create a random and normalized vector.
+     * @param startAngle The start angle in radian. (Default: 0)
+     * @param endAngle The end angle in radian. (Default: 2pi)
+     */
+    static random(startAngle?: number, endAngle?: number): Vector;
+
+    /**
      * @desc The constructor which accepts optional components.
      * @param x The x component.
      * @param y The y component.
