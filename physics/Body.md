@@ -43,7 +43,7 @@ type BodyOptions = Partial<{
     maxSpeed: number;
     angularSpeed: number;
     maxAngularSpeed: number;
-    gravity: Vector;
+    gravity: Vector | null;
     density: number;
     mass: number;
     stiffness: number;
@@ -266,9 +266,9 @@ abstract class Body extends EventEmitter<BodyEvents> implements BodyLike, Render
     maxAngularSpeed: number;
 
     /**
-     * @desc The gravity effect of the body.
+     * @desc The gravity effect of the body. (`null` means no gravity.)
      */
-    gravity: Vector;
+    gravity: Vector | null;
 
     /**
      * @desc The stiffness of the body.
