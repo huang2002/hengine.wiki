@@ -3,11 +3,13 @@
 ```ts
 /**
  * @desc The type of particle initializers.
+ * (Its return value will be received by its corresponding `cleaner`.)
  */
 type ParticleInitializer<T extends SceneObject = SceneObject, U = unknown> = (particle: T, life: number) => U;
 
 /**
  * @desc The type of particle cleaners.
+ * (`legacy` is the return value of its corresponding `initializer`.)
  */
 type ParticleCleaner<T extends SceneObject = SceneObject, U = unknown> = (particle: T, legacy: U) => void;
 
