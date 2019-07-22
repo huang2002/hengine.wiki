@@ -21,6 +21,7 @@
         - [Layer](Layer)
         - [Line](Line)
         - [Paragraph](Paragraph)
+        - [Particles](Particles)
         - [Polygon](Polygon)
         - [Rectangle](Rectangle)
         - [Shape](Shape)
