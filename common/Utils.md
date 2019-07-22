@@ -117,6 +117,11 @@ namespace Utils {
     function removeIndex(array: unknown[], index: number): void;
 
     /**
+     * @desc Insert the item into the array at the given index.
+     */
+    function insert<T = unknown>(array: T[], index: number, item: T): void;
+
+    /**
      * @desc Mix `a` and `b` according to `k`.
      * @returns `a + (b - a) * k`.
      */
