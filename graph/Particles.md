@@ -36,7 +36,7 @@ type ParticlesOptions<T extends SceneObject = SceneObject, U = unknown> = Partia
 }>;
 
 /**
- * @desc The class of particless.
+ * @desc The class of particles.
  */
 class Particles<T extends SceneObject = SceneObject, U = unknown>
     implements Required<ParticlesOptions<T, U>>, Renderable {
@@ -82,6 +82,9 @@ class Particles<T extends SceneObject = SceneObject, U = unknown>
      */
     maxLife: number;
 
+    /**
+     * @desc The particle items.
+     */
     items: T[];
 
     /**
