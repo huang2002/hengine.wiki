@@ -11,7 +11,7 @@ type EngineOptions = Partial<{
     pointer: Pointer;
     inspector: Inspector | null;
     baseTime: number;
-    maxTimeScale: number;
+    maxDelay: number;
     currentScene: Scene | null;
     rerenderOnResize: boolean;
     restoration: boolean;
@@ -85,10 +85,10 @@ class Engine extends EventEmitter<EngineEvents> {
     baseTime: number;
 
     /**
-     * @desc The maximum time scale. (If the time scale of some frame
-     * is bigger than this value, the frame will be jumped.)
+     * @desc The maximum update delay. (If the delay of some frame
+     * is larger than this value, the frame will be ignored.)
      */
-    maxTimeScale: number;
+    maxDelay: number;
 
     /**
      * @desc The current scene instance.
