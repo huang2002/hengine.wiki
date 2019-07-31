@@ -128,6 +128,11 @@ namespace Utils {
     function mix(a: number, b: number, k: number): number;
 
     /**
+     * @desc Get a random number between `min` and `max`.
+     */
+    function random(min: number, max: number): number;
+
+    /**
      * @desc Transform an angle from radian to degree.
      * @returns `rad / Math.PI * 180`.
      */
