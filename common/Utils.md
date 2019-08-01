@@ -133,6 +133,11 @@ namespace Utils {
     function random(min: number, max: number): number;
 
     /**
+     * @desc Randomly pick one element from the given array.
+     */
+    function pick<T = unknown>(options: T[]): T;
+
+    /**
      * @desc Transform an angle from radian to degree.
      * @returns `rad / Math.PI * 180`.
      */
