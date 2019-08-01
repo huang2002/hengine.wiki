@@ -16,6 +16,7 @@ type TextOptions = Partial<{
     fillFirst: boolean;
     preferShadow: boolean;
     position: Vector;
+    rotation: number;
     style: Partial<TextStyle>;
 }>;
 
@@ -68,6 +69,11 @@ class Text implements Renderable {
      * @desc The position of the text.
      */
     position: Vector;
+
+    /**
+     * @desc The rotation of the text.
+     */
+    rotation: number;
 
     /**
      * @desc The style of the text.

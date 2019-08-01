@@ -13,6 +13,7 @@ type ParagraphOptions = Partial<{
     fillFirst: boolean;
     preferShadow: boolean;
     position: Vector;
+    rotation: number;
     style: Partial<TextStyle>;
 }>;
 
@@ -70,6 +71,11 @@ class Paragraph implements Renderable {
      * @desc The position of the paragraph.
      */
     position: Vector;
+
+    /**
+     * @desc The rotation of the paragraph.
+     */
+    rotation: number;
 
     /**
      * @desc The style of the paragraph.
