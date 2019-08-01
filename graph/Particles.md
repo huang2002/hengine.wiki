@@ -33,6 +33,7 @@ type ParticlesOptions<T extends SceneObject = SceneObject, U = unknown> = Partia
     initializer: ParticleInitializer<T, U> | null;
     cleaner: ParticleCleaner<T, U> | null;
     sequential: boolean;
+    loop: boolean;
 }>;
 
 /**
@@ -111,6 +112,13 @@ class Particles<T extends SceneObject = SceneObject, U = unknown>
      * @desc Whether the particles should be spawned sequentially.
      */
     sequential: boolean;
+
+    /**
+     * @desc Whether to always spawn new particles. (If the item count
+     * reach the maximum limit, the oldest ones will be replaced with
+     * new ones; otherwise, there is nothing special.)
+     */
+    loop: boolean;
 
     /**
      * @desc Set both `minLife` and `maxLife` to the given value.
