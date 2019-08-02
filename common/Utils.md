@@ -107,6 +107,11 @@ namespace Utils {
          */
         const TRANSPARENT = "rgba(0,0,0,0)";
 
+        /**
+         * @desc Whether the browser is in touch mode.
+         */
+        const IS_TOUCH_MODE: boolean;
+
     }
 
     /**
