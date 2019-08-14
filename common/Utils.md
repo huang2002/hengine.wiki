@@ -67,6 +67,11 @@ namespace Utils {
          */
         threshold: number;
 
+        /**
+         * @desc The timestamp of last invocation.
+         */
+        lastCallTime:number;
+
     }
 
     /**
