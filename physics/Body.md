@@ -316,6 +316,16 @@ abstract class Body extends EventEmitter<BodyEvents> implements BodyLike, Render
     impulse: Vector;
 
     /**
+     * @desc Same to `position.x`, but will also update the bounds.
+     */
+    x: number;
+
+    /**
+     * @desc Same to `position.y`, but will also update the bounds.
+     */
+    y: number;
+
+    /**
      * @desc Set the density of the body and update its mass.
      */
     setDensity(density: number): this;
