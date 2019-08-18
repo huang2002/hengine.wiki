@@ -30,6 +30,11 @@ interface RendererLike {
 }
 
 /**
+ * @desc The type of UI vector transform callbacks.
+ */
+type UIVectorTransform = (renderer: Renderer) => VectorLike;
+
+/**
  * @desc The type of renderer options. (The explanation of these
  * properties can be found in the definition of the `Renderer` class.)
  */
@@ -202,6 +207,12 @@ class Renderer extends EventEmitter<RendererEvents> implements RendererLike {
      * @desc Create a layer and provide some defaults for it according to the renderer.
      */
     createLayer(options?: LayerOptions): Layer;
+
+    /**
+     * @desc Create a reactive vector which updates on resizing.
+     * @transform The callback that receives the renderer instance and returns new vectors.
+     */
+    createUIVector(transform: UIVectorTransform): Vector;
 
 }
 ```
