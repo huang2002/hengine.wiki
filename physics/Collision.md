@@ -59,9 +59,9 @@ type CollisionChecker = (body1: BodyLike, body2: BodyLike) => CollisionResult | 
 namespace Collision {
 
     /**
-     * @desc Check and handle the collisions between the bodies.
+     * @desc Solve the collisions between the bodies.
      */
-    function check(bodies: Body[], checker: CollisionChecker): void;
+    function solve(bodies: Body[], checker: CollisionChecker): void;
 
     /**
      * @desc Find the collisions between the bodies.
