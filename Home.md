@@ -78,7 +78,6 @@ You can import these if you use the ES module; or, if you use the UMD module, ac
 ### common
 
 - [EventEmitter](EventEmitter)
-- [Pool](Pool)
 - [Utils](Utils)
 
 ### core
@@ -95,13 +94,12 @@ You can import these if you use the ES module; or, if you use the UMD module, ac
 - [Vector](Vector)
 - [Vertices](Vertices)
 
-### graph
+### graphics
 
 - [Circle](Circle)
 - [Layer](Layer)
 - [Line](Line)
 - [Paragraph](Paragraph)
-- [Particles](Particles)
 - [Polygon](Polygon)
 - [Rectangle](Rectangle)
 - [Shape](Shape)
@@ -121,7 +119,9 @@ You can import these if you use the ES module; or, if you use the UMD module, ac
 - [Renderer](Renderer)
 - [Sizing](Sizing)
 
-### transition
+### extensions
 
+- [Particles](Particles)
+- [Pool](Pool)
 - [Timing](Timing)
 - [Transition](Transition)

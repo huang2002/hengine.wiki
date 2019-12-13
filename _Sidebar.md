@@ -4,7 +4,6 @@
 - API Reference
     - common
         - [EventEmitter](EventEmitter)
-        - [Pool](Pool)
         - [Utils](Utils)
     - core
         - [Engine](Engine)
@@ -16,12 +15,11 @@
         - [Bounds](Bounds)
         - [Vector](Vector)
         - [Vertices](Vertices)
-    - graph
+    - graphics
         - [Circle](Circle)
         - [Layer](Layer)
         - [Line](Line)
         - [Paragraph](Paragraph)
-        - [Particles](Particles)
         - [Polygon](Polygon)
         - [Rectangle](Rectangle)
         - [Shape](Shape)
@@ -36,6 +34,8 @@
     - renderer
         - [Renderer](Renderer)
         - [Sizing](Sizing)
-    - transition
+    - extensions
+        - [Particles](Particles)
+        - [Pool](Pool)
         - [Timing](Timing)
         - [Transition](Transition)
