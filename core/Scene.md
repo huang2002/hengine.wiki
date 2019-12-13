@@ -196,6 +196,12 @@ class Scene extends EventEmitter<SceneEvents> {
     disuse(effect: SceneEffect): this;
 
     /**
+     * @desc Add a transition effect to the scene. (The transition will be
+     * automatically removed when it ends; using `Transition.pool` internally.)
+     */
+    animate(options: TransitionOptions): Transition;
+
+    /**
      * @desc Get the focus of the pointer. (Use `filter` to filter the candidates if provided.)
      */
     getFocus(filter?: Utils.Callback<void, Body, any>): Body | null;
