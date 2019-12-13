@@ -46,6 +46,11 @@ interface TransitionEvents {
 class Transition<T extends object = any> extends EventEmitter<TransitionEvents> implements SceneEffect {
 
     /**
+     * @desc A transition object pool.
+     */
+    static pool: Pool<Transition<any>, any>;
+
+    /**
      * @desc The defaults of transition options.
      */
     static defaults: TransitionOptions<any>;
