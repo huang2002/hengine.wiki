@@ -129,7 +129,7 @@ namespace Utils {
     /**
      * @desc Insert the item into the array at the given index.
      */
-    function insert<T = unknown>(array: T[], index: number, item: T): void;
+    function insertIndex<T = unknown>(array: T[], index: number, item: T): void;
 
     /**
      * @desc Mix `a` and `b` according to `k`.
